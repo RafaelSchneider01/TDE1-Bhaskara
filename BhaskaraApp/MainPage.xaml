@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BhaskaraApp.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" 
+                             Spacing="15" 
+                             MaximumWidthRequest="450" 
+                             HorizontalOptions="Center">
+
+            <Label Text="Cálculo de Equação do 2º Grau"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="{StaticResource Primary}" />
+
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Coeficiente A (a):" FontAttributes="Bold" />
+                <Entry x:Name="EntryA"
+                       Placeholder="Ex: 1"
+                       Keyboard="Numeric" />
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Coeficiente B (b):" FontAttributes="Bold" />
+                <Entry x:Name="EntryB"
+                       Placeholder="Ex: -5"
+                       Keyboard="Numeric" />
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Coeficiente C (c):" FontAttributes="Bold" />
+                <Entry x:Name="EntryC"
+                       Placeholder="Ex: 6"
+                       Keyboard="Numeric" />
+            </VerticalStackLayout>
+
+            <Button Text="Calcular Raízes"
+                    Clicked="OnCalcularClicked"
+                    Margin="0,15,0,0"
+                    CornerRadius="10" />
+
+            <BoxView HeightRequest="1" Color="Gray" Margin="0,10" />
+
+            <Label x:Name="LabelDelta"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Label x:Name="LabelResultado"
+                   FontSize="16"
+                   HorizontalOptions="Center"
+                   HorizontalTextAlignment="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
